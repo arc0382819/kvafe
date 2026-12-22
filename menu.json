@@ -1,0 +1,162 @@
+[
+  {
+    "id": "s0",
+    "name": "Пончики",
+    "photo": "assets/23.jpg",
+    "alt": "Пончик с начинкой и кофе с ореховой крошкой на зелёном столике",
+    "items": [
+      {
+        "id": "i00",
+        "name": "Клубника-ваниль",
+        "description": "",
+        "photo": "",
+        "available": true,
+        "variants": [
+          {
+            "id": "base",
+            "label": "",
+            "price": 195
+          }
+        ]
+      },
+      {
+        "id": "i01",
+        "name": "Смородина",
+        "description": "",
+        "photo": "",
+        "available": true,
+        "variants": [
+          {
+            "id": "base",
+            "label": "",
+            "price": 195
+          }
+        ]
+      },
+      {
+        "id": "i02",
+        "name": "Банан-нутелла",
+        "description": "",
+        "photo": "",
+        "available": true,
+        "variants": [
+          {
+            "id": "base",
+            "label": "",
+            "price": 295
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s1",
+    "name": "Напитки",
+    "photo": "assets/21.webp",
+    "alt": "Кофе с собой",
+    "items": [
+      {
+        "id": "i10",
+        "name": "Капучино",
+        "description": "",
+        "photo": "",
+        "available": true,
+        "variants": [],
+        "priceRange": "239–329 ₽"
+      },
+      {
+        "id": "i11",
+        "name": "Банановый брауни",
+        "description": "",
+        "photo": "",
+        "available": true,
+        "variants": [
+          {
+            "id": "base",
+            "label": "",
+            "price": 340
+          }
+        ],
+        "group": "Квавторские рафы · 0,3 л"
+      },
+      {
+        "id": "i12",
+        "name": "Kinder Bueno",
+        "description": "",
+        "photo": "",
+        "available": true,
+        "variants": [
+          {
+            "id": "base",
+            "label": "",
+            "price": 330
+          }
+        ]
+      },
+      {
+        "id": "i13",
+        "name": "Птичье молоко",
+        "description": "",
+        "photo": "",
+        "available": true,
+        "variants": [
+          {
+            "id": "base",
+            "label": "",
+            "price": 320
+          }
+        ]
+      },
+      {
+        "id": "i14",
+        "name": "Арахис-шоколад",
+        "description": "",
+        "photo": "",
+        "available": true,
+        "variants": [
+          {
+            "id": "base",
+            "label": "",
+            "price": 320
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s2",
+    "name": "Десерты",
+    "photo": "assets/18.webp",
+    "alt": "Синнабоны с кремом на витрине Квафе",
+    "items": [
+      {
+        "id": "i20",
+        "name": "Орешки с карамелью и арахисом",
+        "description": "",
+        "photo": "",
+        "available": true,
+        "variants": [
+          {
+            "id": "base",
+            "label": "",
+            "price": 35
+          }
+        ]
+      },
+      {
+        "id": "i21",
+        "name": "Печенье к кофе",
+        "description": "",
+        "photo": "",
+        "available": true,
+        "variants": [
+          {
+            "id": "base",
+            "label": "",
+            "price": 25
+          }
+        ]
+      }
+    ]
+  }
+]

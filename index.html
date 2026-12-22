@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ru">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,9 +18,11 @@
 <meta property="og:image:alt" content="Пончики с начинкой и кофе в Квафе">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logos.webp">
-<link rel="stylesheet" href="styles.css?v=2">
-<script defer src="menu.js?v=2"></script>
+<link rel="stylesheet" href="styles.css?v=4">
+<script defer src="cart.js?v=4"></script>
+<script defer src="menu.js?v=4"></script>
 <body id="top">
+<div id="demoNotice" hidden><div class="wrap">Вы видите свои демо-правки. Другие их не видят <button class="btn" id="clearDemo">Сбросить</button><span role="alert"></span></div></div>
 <header class="wrap"><a class="brand" href="#top" aria-label="Квафе, в начало"><img src="assets/logos.webp" alt=""></a>
 <nav><a href="#menu">Меню</a><a href="#place">О кофейне</a><a href="#visit">Как найти</a></nav>
 <a class="tel" href="tel:+79818643803"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2q2 4 6 6l2-3 5 2v4q0 3-5 1Q5 17 3 6Q3 3 5 3Z"/></svg>+7 (981) 864-38-03</a></header>
@@ -56,19 +58,11 @@
   <i aria-hidden="true">✦</i>
 </div></section>
 <section id="menu"><div class="wrap">
-<h2>Меню</h2><div class="tabs" hidden></div>
-<article class="split"><img class="photo" loading="lazy" src="assets/23.jpg" width="1280" height="960" alt="Пончик с начинкой и кофе с ореховой крошкой на зелёном столике"><div><h3>Пончики</h3><div class="item">Клубника-ваниль<strong>195 ₽</strong></div>
-<div class="item">Смородина<strong>195 ₽</strong></div>
-<div class="item">Банан-нутелла<strong>295 ₽</strong></div></div></article>
-<article class="split"><img class="photo" loading="lazy" src="assets/21.webp" srcset="assets/21s.webp 480w, assets/21.webp 720w" sizes="(max-width:760px) 100vw, 48vw" width="720" height="1280" alt="Кофе с собой"><div><h3>Напитки</h3><div class="item">Капучино<strong>239–329 ₽</strong></div>
-<h4>Квавторские рафы · 0,3 л</h4>
-<div class="item">Банановый брауни<strong>340 ₽</strong></div>
-<div class="item">Kinder Bueno<strong>330 ₽</strong></div>
-<div class="item">Птичье молоко<strong>320 ₽</strong></div>
-<div class="item">Арахис-шоколад<strong>320 ₽</strong></div></div></article>
-<article class="split"><img class="photo pastries" loading="lazy" src="assets/18.webp" srcset="assets/18s.webp 480w, assets/18.webp 960w" sizes="(max-width:760px) 100vw, 48vw" width="960" height="1280" alt="Синнабоны с кремом на витрине Квафе"><div><h3>Десерты</h3><div class="item">Орешки с карамелью и арахисом<strong>35 ₽</strong></div>
-<div class="item">Печенье к кофе<strong>25 ₽</strong></div></div></article>
+<aside id="promo" hidden></aside><h2>Меню</h2><div id="notice" role="status"></div><div class="tabs" hidden></div>
 </div></section>
 <section class="wrap split" id="place"><div class="pictures"><img class="photo" loading="lazy" src="assets/04.webp" srcset="assets/04s.webp 480w, assets/04.webp 1280w" sizes="(max-width:760px) 100vw, 48vw" width="1280" height="960" alt="Столики под постерами с лягушками"> <img class="photo" loading="lazy" src="assets/20.webp" srcset="assets/20s.webp 480w, assets/20.webp 960w" sizes="(max-width:760px) 100vw, 48vw" width="960" height="1280" alt="Зелёная лягушка на крышке"></div><div><h2>Внутри «Квафе»</h2><p>У нас маленький зал с диваном, круглыми столиками и лягушками на стенах. Выпечку готовим сами.</p><p>Берёте кофе с собой? Посмотрите на крышку стакана. Там тоже лягушка!</p></div></section>
 <section id="visit"><div class="wrap split"><div><h2>Как нас найти</h2><p>Санкт-Петербург<br><strong>7-я Красноармейская ул., 3Б</strong><br>Вход со двора</p><p>Каждый день с 9:00 до 21:00<br><a href="tel:+79818643803">+7 (981) 864-38-03</a></p><div class="actions"><a class="btn" href="https://yandex.ru/maps/org/kvafe/17124049461/">Яндекс Карты ↗</a><b aria-hidden="true">←</b><div class="frog"><img loading="lazy" src="assets/logos.webp" alt=""><svg class="blink" viewBox="0 0 480 480" aria-hidden="true"><use href="#eyelids"/></svg></div></div></div><img class="photo" loading="lazy" src="assets/01.webp" srcset="assets/01s.webp 480w, assets/01.webp 1280w" sizes="(max-width:760px) 100vw, 48vw" width="1280" height="1217" alt="Дверь между окнами с розовыми надписями"></div></section>
-</main></body></html>
+</main>
+<footer class="wrap"><a href="admin/">Вход для владельца</a></footer>
+<button id="basket" hidden></button>
+<dialog id="drawer" aria-labelledby="heading"><div class="topline"><h3 id="heading" tabindex="-1"></h3><button aria-label="Закрыть" id="closeCart">×</button></div><div id="content"></div></dialog></body></html>

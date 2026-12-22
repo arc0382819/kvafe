@@ -1,0 +1,22 @@
+{
+  "minimum": 500,
+  "fee": 150,
+  "freeFrom": 1500,
+  "start": "09:00",
+  "end": "20:30",
+  "delivery": true,
+  "pickup": true,
+  "zone": "Уточняется",
+  "isExample": true,
+  "promo": {
+    "on": false,
+    "title": "",
+    "text": ""
+  },
+  "photos": [
+    "assets/13.webp",
+    "assets/04.webp",
+    "assets/20.webp",
+    "assets/01.webp"
+  ]
+}
